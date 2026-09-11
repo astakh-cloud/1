@@ -1,0 +1,27 @@
+sponsor,plan_year,carrier,coverage,persons_covered,premium_usd,commissions_usd,fees_usd,broker
+Grid Dynamics,2025,Blue Cross of California (Anthem),"Medical + Rx (HMO/PPO), EAP",694,8306670,375815,3502,Digital Insurance LLC (OneDigital)
+Grid Dynamics,2025,Principal Life,Dental + Vision,758,618975,61924,51093,Digital Insurance Inc (OneDigital); Centro Benefits Research LLC (overrides)
+Grid Dynamics,2025,Anthem Life,Life / AD&D,352,117041,11811,0,Digital Insurance LLC (OneDigital)
+Grid Dynamics,2025,Anthem Life,LTD,352,63112,6311,0,Digital Insurance LLC (OneDigital)
+Grid Dynamics,2025,Anthem Life,STD,351,55350,5535,0,Digital Insurance LLC (OneDigital)
+Grid Dynamics,2025,ArmadaCare,Supplemental health (exec),14,151814,4350,0,Digital Insurance Inc (OneDigital)
+Grid Dynamics,2025,Four Ever Life,Health (expat/travel),4,101288,19813,0,InsuranceTOGO-Worldwide Ins. Agency
+Grid Dynamics,2025,LegalShield,Legal,131,21595,2293,0,Digital Insurance Inc (OneDigital)
+Grid Dynamics,2024,Blue Cross of California (Anthem),Medical + Rx (HMO/PPO),661,7515361,374516,11555,Digital Insurance LLC (OneDigital)
+Grid Dynamics,2024,Principal Life,Dental + Vision,700,579436,57882,46099,Digital Insurance Inc (OneDigital); Centro Benefits Research LLC (overrides)
+Grid Dynamics,2024,Anthem Life (Jan-Mar),Life / AD&D / STD / LTD,275,45013,1306,0,Digital Insurance LLC (OneDigital)
+Grid Dynamics,2024,Standard Insurance (Apr-Dec),Life / AD&D / STD / LTD,337,110721,14204,3823,Digital Insurance LLC (OneDigital)
+Grid Dynamics,2024,Anthem Blue Cross Life & Health,"Life / AD&D / STD / LTD, EAP",321,19440,969,30,Digital Insurance LLC (OneDigital)
+Grid Dynamics,2024,ArmadaCare,Supplemental health (exec),15,109937,3575,0,Digital Insurance Inc (OneDigital)
+Grid Dynamics,2024,Four Ever Life,Health (expat/travel),332,95728,19146,0,InsuranceTOGO-Worldwide Ins. Agency
+Grid Dynamics,2024,LegalShield,Legal,130,24678,2641,0,Digital Insurance Inc (OneDigital)
+EPAM,2025,Vision Service Plan,Vision (experience-rated; earned premium),2218,345436,0,0,—
+EPAM,2025,Aetna Life,Accident + Hospital indemnity,2768,458018,68741,0,NFP Corporate Services (PA)
+EPAM,2025,ARAG,Legal,1402,153386,18406,0,The Meltzer Group
+EPAM,2025,Lincoln National Life,Life / AD&D / EAP,2661,980428,67226,43324,NFP Corporate Services (PA); NFP Corporate Services (SE)
+EPAM,2025,Lincoln National Life,LTD,2661,444195,0,19957,NFP Corporate Services (SE); NFP Insurance Services
+EPAM,2024,Vision Service Plan,Vision (experience-rated; earned premium),2407,356643,0,0,—
+EPAM,2024,Aetna Life,Accident + Hospital indemnity,3043,501768,88048,0,NFP Corporate Services (PA)
+EPAM,2024,ARAG,Legal,1424,156963,15531,0,The Meltzer Group
+EPAM,2024,Lincoln National Life,Life / AD&D / EAP,2813,938472,68941,42808,NFP Corporate Services (PA); Meltzer Group
+EPAM,2024,Lincoln National Life,LTD,2813,432212,0,16723,Meltzer Group; NFP Insurance Services
